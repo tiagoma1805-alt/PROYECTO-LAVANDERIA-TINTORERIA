@@ -1,0 +1,11 @@
+{
+    "totalClientes": 8,
+    "totalPrendas": 8,
+    "totalServicios": 8,
+    "totalEmpleados": 8,
+    "totalOrdenes": 8,
+    "totalPagos": 8,
+    "ordenesPendientes": 5,
+    "ordenesEntregadas": 3,
+    "ingresosTotales": 167000
+}
